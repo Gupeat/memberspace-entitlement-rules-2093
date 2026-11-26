@@ -1,0 +1,8 @@
+$ node scripts/e2e.mjs --fast
+# exit=0
+# duration=8286ms
+
+RESULT: PASS e2e 断言 101 项，截图 6 张。
+覆盖：权限菜单/403 直达、0/50/51 边界、类别≥1、过去日期、确认文案、历史折叠、启用后停用与扣减不变。
+--- preview log tail ---
+➜  Local:   127.0.0.1:4173/

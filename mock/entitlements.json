@@ -1,0 +1,254 @@
+{
+  "generatedAt": "2026-11-25T09:30:00+08:00",
+  "org_id": "9f8e7d6c-5b4a-4321-9876-010203040506",
+  "site_id": "8a7b6c5d-4e3f-4a21-b3c4-d5e6f7081920",
+  "timezone": "Asia/Shanghai",
+  "levels": [
+    {
+      "id": "lvl-standard",
+      "code": "standard",
+      "name": "标准会员",
+      "rank": 1
+    },
+    {
+      "id": "lvl-professional",
+      "code": "professional",
+      "name": "专业会员",
+      "rank": 2
+    },
+    {
+      "id": "lvl-enterprise",
+      "code": "enterprise",
+      "name": "企业会员",
+      "rank": 3
+    },
+    {
+      "id": "lvl-strategic",
+      "code": "strategic",
+      "name": "战略伙伴会员",
+      "rank": 4
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-seminar",
+      "name": "行业研讨",
+      "description": "月度行业趋势闭门研讨"
+    },
+    {
+      "id": "cat-workshop",
+      "name": "技能实训",
+      "description": "面向会员团队的小班实训"
+    },
+    {
+      "id": "cat-policy",
+      "name": "政策解读",
+      "description": "产业政策与合规专题解读"
+    },
+    {
+      "id": "cat-board",
+      "name": "私董会",
+      "description": "跨企业决策者圆桌"
+    }
+  ],
+  "accounts": [
+    {
+      "accountId": "acc-lin",
+      "name": "林知夏",
+      "role": "学院管理员",
+      "siteScope": "园区学院",
+      "permissions": [
+        "academy.entitlement.config",
+        "academy.entitlement.view"
+      ]
+    },
+    {
+      "accountId": "acc-gu",
+      "name": "顾砚秋",
+      "role": "教务管理员",
+      "siteScope": "园区学院",
+      "permissions": [
+        "academy.entitlement.config",
+        "academy.entitlement.view"
+      ]
+    },
+    {
+      "accountId": "acc-zhou",
+      "name": "周雨桐",
+      "role": "运营专员",
+      "siteScope": "园区学院",
+      "permissions": [
+        "academy.entitlement.view"
+      ]
+    },
+    {
+      "accountId": "acc-shen",
+      "name": "沈观澜",
+      "role": "数据审计员",
+      "siteScope": "园区学院",
+      "permissions": [
+        "academy.entitlement.view"
+      ]
+    },
+    {
+      "accountId": "acc-near",
+      "name": "唐近",
+      "role": "运营主管（近义权限）",
+      "siteScope": "园区学院",
+      "permissions": [
+        "academy.entitlement.config.read",
+        "academy.entitlement.view"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "aaaaaaaa-0000-4000-8000-000000000101",
+      "org_id": "9f8e7d6c-5b4a-4321-9876-010203040506",
+      "site_id": "8a7b6c5d-4e3f-4a21-b3c4-d5e6f7081920",
+      "levelId": "lvl-standard",
+      "doorsPerPeriod": 12,
+      "categoryIds": [
+        "cat-seminar",
+        "cat-workshop"
+      ],
+      "effectiveDate": "2026-10-01",
+      "status": "active",
+      "created_at": "2026-09-25T09:00:00+08:00",
+      "created_by": "林知夏",
+      "updated_at": "2026-10-08T09:12:00+08:00",
+      "updated_by": "林知夏",
+      "deleted_at": null,
+      "disabledAt": null,
+      "disabledBy": null
+    },
+    {
+      "id": "aaaaaaaa-0000-4000-8000-000000000102",
+      "org_id": "9f8e7d6c-5b4a-4321-9876-010203040506",
+      "site_id": "8a7b6c5d-4e3f-4a21-b3c4-d5e6f7081920",
+      "levelId": "lvl-standard",
+      "doorsPerPeriod": 10,
+      "categoryIds": [
+        "cat-seminar"
+      ],
+      "effectiveDate": "2026-07-01",
+      "status": "inactive",
+      "created_at": "2026-06-15T10:00:00+08:00",
+      "created_by": "顾砚秋",
+      "updated_at": "2026-06-20T10:20:00+08:00",
+      "updated_by": "顾砚秋",
+      "deleted_at": null,
+      "disabledAt": "2026-09-30T18:00:00+08:00",
+      "disabledBy": "林知夏"
+    },
+    {
+      "id": "aaaaaaaa-0000-4000-8000-000000000103",
+      "org_id": "9f8e7d6c-5b4a-4321-9876-010203040506",
+      "site_id": "8a7b6c5d-4e3f-4a21-b3c4-d5e6f7081920",
+      "levelId": "lvl-standard",
+      "doorsPerPeriod": 8,
+      "categoryIds": [
+        "cat-seminar",
+        "cat-policy"
+      ],
+      "effectiveDate": "2026-04-01",
+      "status": "inactive",
+      "created_at": "2026-03-12T14:00:00+08:00",
+      "created_by": "林知夏",
+      "updated_at": "2026-03-18T16:05:00+08:00",
+      "updated_by": "林知夏",
+      "deleted_at": null,
+      "disabledAt": "2026-06-30T18:00:00+08:00",
+      "disabledBy": "顾砚秋"
+    },
+    {
+      "id": "aaaaaaaa-0000-4000-8000-000000000201",
+      "org_id": "9f8e7d6c-5b4a-4321-9876-010203040506",
+      "site_id": "8a7b6c5d-4e3f-4a21-b3c4-d5e6f7081920",
+      "levelId": "lvl-professional",
+      "doorsPerPeriod": 24,
+      "categoryIds": [
+        "cat-seminar",
+        "cat-workshop",
+        "cat-policy"
+      ],
+      "effectiveDate": "2026-11-01",
+      "status": "active",
+      "created_at": "2026-10-20T11:00:00+08:00",
+      "created_by": "顾砚秋",
+      "updated_at": "2026-10-28T15:40:00+08:00",
+      "updated_by": "顾砚秋",
+      "deleted_at": null,
+      "disabledAt": null,
+      "disabledBy": null
+    },
+    {
+      "id": "aaaaaaaa-0000-4000-8000-000000000202",
+      "org_id": "9f8e7d6c-5b4a-4321-9876-010203040506",
+      "site_id": "8a7b6c5d-4e3f-4a21-b3c4-d5e6f7081920",
+      "levelId": "lvl-professional",
+      "doorsPerPeriod": 18,
+      "categoryIds": [
+        "cat-seminar",
+        "cat-workshop"
+      ],
+      "effectiveDate": "2026-06-01",
+      "status": "inactive",
+      "created_at": "2026-05-08T09:30:00+08:00",
+      "created_by": "林知夏",
+      "updated_at": "2026-05-12T09:15:00+08:00",
+      "updated_by": "林知夏",
+      "deleted_at": null,
+      "disabledAt": "2026-10-31T18:00:00+08:00",
+      "disabledBy": "顾砚秋"
+    },
+    {
+      "id": "aaaaaaaa-0000-4000-8000-000000000301",
+      "org_id": "9f8e7d6c-5b4a-4321-9876-010203040506",
+      "site_id": "8a7b6c5d-4e3f-4a21-b3c4-d5e6f7081920",
+      "levelId": "lvl-enterprise",
+      "doorsPerPeriod": 40,
+      "categoryIds": [
+        "cat-seminar",
+        "cat-workshop",
+        "cat-policy",
+        "cat-board"
+      ],
+      "effectiveDate": "2026-09-15",
+      "status": "active",
+      "created_at": "2026-08-30T10:00:00+08:00",
+      "created_by": "林知夏",
+      "updated_at": "2026-09-02T11:05:00+08:00",
+      "updated_by": "林知夏",
+      "deleted_at": null,
+      "disabledAt": null,
+      "disabledBy": null
+    }
+  ],
+  "deductionSummary": [
+    {
+      "levelId": "lvl-standard",
+      "periodLabel": "2026 年 11 月",
+      "deductedDoors": 8,
+      "updatedAt": "2026-11-24T18:00:00+08:00"
+    },
+    {
+      "levelId": "lvl-professional",
+      "periodLabel": "2026 年 11 月",
+      "deductedDoors": 15,
+      "updatedAt": "2026-11-24T18:00:00+08:00"
+    },
+    {
+      "levelId": "lvl-enterprise",
+      "periodLabel": "2026 年 11 月",
+      "deductedDoors": 26,
+      "updatedAt": "2026-11-24T18:00:00+08:00"
+    },
+    {
+      "levelId": "lvl-strategic",
+      "periodLabel": "2026 年 11 月",
+      "deductedDoors": 0,
+      "updatedAt": "2026-11-24T18:00:00+08:00"
+    }
+  ]
+}

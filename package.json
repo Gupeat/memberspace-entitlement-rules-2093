@@ -1,0 +1,33 @@
+{
+  "name": "academy-entitlement-settings",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node node_modules/vite/bin/vite.js --host 127.0.0.1",
+    "build": "node scripts/build.mjs",
+    "typecheck": "node scripts/typecheck.mjs",
+    "test": "node node_modules/vitest/vitest.mjs run",
+    "preview": "node node_modules/vite/bin/vite.js preview --host 127.0.0.1 --port 4173 --strictPort",
+    "check": "node scripts/check-entitlements.mjs",
+    "e2e": "node scripts/e2e.mjs --fast",
+    "screens": "node scripts/e2e.mjs --fast",
+    "verify": "node scripts/run_acceptance.mjs",
+    "verify:evidence": "node scripts/verify-evidence.mjs"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "6.30.1",
+    "tdesign-react": "1.18.6"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.18",
+    "@types/react-dom": "18.3.5",
+    "@vitejs/plugin-react": "4.3.4",
+    "playwright-core": "1.65.1",
+    "typescript": "5.6.3",
+    "vite": "5.4.11",
+    "vitest": "2.1.8"
+  }
+}

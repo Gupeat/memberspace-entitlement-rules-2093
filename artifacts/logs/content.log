@@ -1,0 +1,5 @@
+$ node scripts/check-content.mjs
+# exit=0
+# duration=225ms
+
+RESULT: PASS 内容审计通过；扫描 45 个文本文件、53 个仓库文件；依赖白名单、README 章节、后端/小程序边界、敏感信息与绝对路径均无违规。

@@ -1,0 +1,46 @@
+{
+  "count": 8,
+  "files": [
+    {
+      "path": "artifacts/acceptance.json",
+      "sha256": "07d3abe2ed5fc2363bfcc94d4ec822cadd0a018c73be77d48c3362b506b177f7",
+      "bytes": 17918
+    },
+    {
+      "path": "docs/screens/entitlements-groups.png",
+      "sha256": "5d87d35e9fb68e44cc4260ffe74cf73c36276eb9484f38074cda921f893c3161",
+      "bytes": 175838
+    },
+    {
+      "path": "docs/screens/door-51-range.png",
+      "sha256": "ff271262eb6e58dc5ed8f9b93fbf672596cdb850abb309fc61e41edf02f3d185",
+      "bytes": 157809
+    },
+    {
+      "path": "docs/screens/forbidden-403.png",
+      "sha256": "2b48580aa1a968bc78349ecb01a42e517472f30ea26bad4614f27d3a7e610205",
+      "bytes": 46787
+    },
+    {
+      "path": "docs/screens/entitlements-no-history.png",
+      "sha256": "bb5dad41f05b91558ed21bba2d28eebcd5777ce2ff3132e884f318b3d7e6474f",
+      "bytes": 23301
+    },
+    {
+      "path": "docs/screens/entitlements-empty.png",
+      "sha256": "6e780c4e7b1557961913ccb3bc2f4ae3884408d7bcecb5472305dcabb3826c74",
+      "bytes": 13599
+    },
+    {
+      "path": "docs/screens/confirm-enable-dialog.png",
+      "sha256": "cb6c7ddb968098cf98766b6d5a22443ce11e9073b5e91fe6e9bfb303b13aade2",
+      "bytes": 147022
+    },
+    {
+      "path": "artifacts/e2e-result.json",
+      "sha256": "ba187499ea53e2fb588170d5291258f982bc8ade8df63df5d35dd87c4a2ab4bf",
+      "bytes": 6958
+    }
+  ],
+  "missing": []
+}

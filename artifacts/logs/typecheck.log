@@ -1,0 +1,5 @@
+$ node scripts/typecheck.mjs
+# exit=0
+# duration=5542ms
+
+

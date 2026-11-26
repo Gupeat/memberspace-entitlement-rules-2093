@@ -1,0 +1,14 @@
+$ node node_modules/vitest/vitest.mjs run
+# exit=0
+# duration=2807ms
+
+RUN  v2.1.8 <repo>
+
+ ✓ src/domain/permissions.test.ts (5 tests) 8ms
+ ✓ src/domain/entitlements.test.ts (16 tests) 51ms
+ ✓ src/api/mockApi.test.ts (4 tests) 19ms
+
+ Test Files  3 passed (3)
+      Tests  25 passed (25)
+   Start at  18:53:16
+   Duration  1.63s (transform 294ms, setup 0ms, collect 500ms, tests 78ms, environment 1ms, prepare 668ms)

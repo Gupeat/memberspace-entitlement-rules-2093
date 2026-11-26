@@ -1,0 +1,43 @@
+$ node scripts/negative-checks.mjs
+# exit=0
+# duration=181ms
+
+PASS 反例被拒绝：门数 51 超出 0–50（rule aaaaaaaa-0000-4000-8000-000000000101 doorsPerPeriod 必须是 0–50 的整数）
+PASS 反例被拒绝：门数 -1 超出下界（rule aaaaaaaa-0000-4000-8000-000000000101 doorsPerPeriod 必须是 0–50 的整数）
+PASS 反例被拒绝：类别数组为空（rule aaaaaaaa-0000-4000-8000-000000000101 categoryIds 至少 1 个）
+PASS 反例被拒绝：类别引用不存在字典（rule aaaaaaaa-0000-4000-8000-000000000101 categoryId cat-unknown 不在字典中）
+PASS 反例被拒绝：同一等级出现两条启用规则（等级 lvl-standard 存在 2 条启用规则，最多 1 条）
+PASS 反例被拒绝：规则缺少 updated_by（修改人不可追溯）（rule aaaaaaaa-0000-4000-8000-000000000101 updated_by 缺失）
+PASS 反例被拒绝：规则 id 不是 UUID（rule rule-1 id 必须是 UUID）
+PASS 反例被拒绝：生效日期为不存在的日历日（rule aaaaaaaa-0000-4000-8000-000000000101 effectiveDate 非法）
+PASS 反例被拒绝：出现金额字段（本单约定金额用分且本单无金额）（snapshot.rules[0].price 出现本单禁止的字段）
+PASS 反例被拒绝：扣减汇总缺少某等级（等级 lvl-standard 缺少 deductionSummary）
+PASS 反例被拒绝：没有无权限账号（403 场景失效）（账号 acc-near 同时持有精确配置权限与相近权限，无法用于前缀回归）
+PASS 反例被拒绝：删除仅持有相近权限的账号（精确匹配回归失效）（至少需要 1 个仅持有相近权限（config.read）的账号用于精确匹配回归）
+PASS 反例被拒绝：等级不足 3 个导致 AC1 不成立
+PASS 反例被拒绝：内容扫描命中密钥（secrets）
+PASS 反例被拒绝：内容扫描命中手机号（手机号）
+PASS 反例被拒绝：内容扫描命中邮箱（邮箱）
+PASS 反例被拒绝：内容扫描命中Windows 绝对路径（Windows 绝对路径）
+PASS 反例被拒绝：内容扫描命中Unix 用户目录（Unix 用户目录绝对路径）
+PASS 反例被拒绝：内容扫描命中代码托管地址（Windows 绝对路径）
+PASS 反例被拒绝：内容扫描命中平台接口（平台或提交接口）
+PASS 反例被拒绝：内容扫描命中客户名称（客户名称占位）
+PASS 反例被拒绝：内容扫描命中转义客户名称（客户名称占位）
+PASS 反例被拒绝：内容扫描命中HTML 实体手机号（手机号）
+PASS 反例被拒绝：内容扫描命中正斜杠盘符路径（Windows 绝对路径）
+PASS 反例被拒绝：内容扫描命中组合附加符拆分的客户名称（客户名称占位）
+PASS 反例被拒绝：内容扫描命中日志中的手机号（手机号）
+PASS 反例被拒绝：正常文本不会被误报
+PASS 反例被拒绝：验收日志纳入文本扫描
+PASS 反例被拒绝：正例：合法的证据哈希/大小/时间通过
+PASS 反例被拒绝：证据字节被篡改后哈希校验失败
+PASS 反例被拒绝：证据哈希被替换后校验失败
+PASS 反例被拒绝：证据早于本次验收开始时判定为 stale
+PASS 反例被拒绝：同一份证据重复计入时哈希互异校验失败
+PASS 反例被拒绝：证据文件缺失时校验失败
+PASS 反例被拒绝：绝对路径证据被拒绝
+PASS 反例被拒绝：正例：合法且证据清单齐全时通过
+PASS 反例被拒绝：缺少必需证据时校验失败
+
+RESULT: PASS negative-checks 共 37 项；所有坏数据、敏感文本与被篡改证据均被独立校验器拒绝，且合法基线通过。

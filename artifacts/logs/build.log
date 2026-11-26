@@ -1,0 +1,13 @@
+$ node scripts/build.mjs
+# exit=0
+# duration=43713ms
+
+vite v5.4.11 building for production...
+transforming...
+✓ 3909 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.56 kB │ gzip:  0.44 kB
+dist/assets/index-H_E0Lwkk.css   94.17 kB │ gzip: 11.25 kB
+dist/assets/index-B0bSZDI9.js   300.98 kB │ gzip: 99.29 kB
+✓ built in 37.18s
